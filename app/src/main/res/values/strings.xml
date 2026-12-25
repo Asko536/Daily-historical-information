@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Chronicle</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_saved">Saved</string>
+
+    <string name="seal_ready_eyebrow">Daily Dispatch</string>
+    <string name="seal_title">A Moment Sealed in Time</string>
+    <string name="seal_subtitle">Tap the wax seal to reveal today\'s surprising chapter from history.</string>
+    <string name="seal_action">Break the Seal</string>
+    <string name="seal_clue_format">Clue: %1$s • %2$s</string>
+
+    <string name="today_headline_on_this_day">Also on This Day</string>
+    <string name="today_surprise_again">Surprise Me Again</string>
+    <string name="today_source_live">Wikimedia Archive</string>
+    <string name="today_source_curated">Curated Edition</string>
+    <string name="today_refresh_desc">Refresh today\'s history feed</string>
+    <string name="today_settings_desc">Open settings</string>
+    <string name="today_streak_label">%1$d day streak</string>
+    <string name="today_unlocked_label">%1$d unlocked</string>
+    <string name="today_offline_banner">Showing offline archive — connect for today\'s full Wikimedia feed.</string>
+
+    <string name="explore_title">Time Machine</string>
+    <string name="explore_subtitle">Wander any date across the centuries</string>
+    <string name="explore_search_hint">Search events, figures, or years…</string>
+    <string name="explore_pick_date">Pick date</string>
+    <string name="explore_no_results">No historical entries match that filter.</string>
+    <string name="explore_loading">Opening archive for %1$s…</string>
+    <string name="explore_retry">Retry</string>
+    <string name="explore_clear_search">Clear search</string>
+
+    <string name="saved_title">Personal Archive</string>
+    <string name="saved_subtitle">Your bookmarked moments and streaks</string>
+    <string name="saved_stat_streak">Day Streak</string>
+    <string name="saved_stat_unlocked">Unlocked</string>
+    <string name="saved_stat_saved">Bookmarked</string>
+    <string name="saved_empty_title">Your reading shelf is quiet</string>
+    <string name="saved_empty_body">Bookmark any surprising moment from Today or the Time Machine to keep it here for quick rereading.</string>
+    <string name="saved_empty_cta">Discover Today\'s Surprise</string>
+
+    <string name="detail_back_desc">Back</string>
+    <string name="detail_share_desc">Share historical surprise</string>
+    <string name="detail_bookmark_add">Save to archive</string>
+    <string name="detail_bookmark_remove">Remove from archive</string>
+    <string name="detail_read_more">Read full article</string>
+    <string name="detail_related_pages">Related Chapters</string>
+    <string name="detail_share_subject">A history surprise from Chronicle</string>
+    <string name="detail_attribution">Source: Wikipedia \"On This Day\" (CC BY-SA 4.0)</string>
+
+    <string name="settings_title">Preferences</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Parchment</string>
+    <string name="settings_theme_dark">Night Study</string>
+    <string name="settings_cache_title">Archive Cache</string>
+    <string name="settings_clear_cache">Clear browsing cache</string>
+    <string name="settings_clear_cache_desc">Removes unbookmarked offline dates while keeping your saved items.</string>
+    <string name="settings_cache_cleared">Browsing cache cleared</string>
+    <string name="settings_about_title">About Chronicle</string>
+    <string name="settings_about_body">Chronicle brings you one tactile surprise from history every day, powered by the public Wikimedia \"On This Day\" archive and a built-in curated collection for offline reading.</string>
+    <string name="settings_close">Done</string>
+
+    <string name="cat_all">All</string>
+    <string name="cat_selected">Featured</string>
+    <string name="cat_events">Events</string>
+    <string name="cat_births">Births</string>
+    <string name="cat_holidays">Observances</string>
+    <string name="cat_deaths">Passings</string>
+    <string name="cat_curated">Curated</string>
+    <string name="hero_image_desc">Archival historical artwork</string>
+    <string name="envelope_image_desc">Sealed parchment envelope with crimson wax seal</string>
+    <string name="empty_archive_image_desc">Magnifying glass, compass, and tied scrolls</string>
+    <string name="date_picker_title">Choose a Day in History</string>
+    <string name="date_picker_confirm">Explore Date</string>
+    <string name="date_picker_cancel">Cancel</string>
+</resources>

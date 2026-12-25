@@ -1,0 +1,6 @@
+{
+  "name": "Chronicle",
+  "description": "Unseal a daily surprise from history with curated stories and live On This Day discoveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
